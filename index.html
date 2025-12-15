@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UK Trade Hire | Hire Trusted Tradespeople</title>
+  <meta name="description" content="Hire vetted UK tradespeople fast. Electricians, plumbers, carpenters & labourers. Simple pricing. No agency fees." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main:#f8fafc;
+      --bg-soft:#eef2ff;
+      --bg-card:#ffffff;
+      --primary:#6366f1;
+      --secondary:#22c55e;
+      --text-dark:#0f172a;
+      --text-muted:#64748b;
+      --border-soft:#e5e7eb;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'Inter', sans-serif; background:linear-gradient(180deg,#f8fafc,#eef2ff); color:var(--text-dark); }
+    h1,h2,h3 { font-family:'Poppins', sans-serif; }
+    .container { max-width:1200px; margin:auto; padding:0 20px; }
+    header { padding:110px 0; background:radial-gradient(circle at top left,#eef2ff,#f8fafc 65%); }
+    section { padding:90px 0; }
+    .btn { display:inline-block; padding:16px 30px; border-radius:14px; font-weight:600; text-decoration:none; margin-right:12px; }
+    .btn-primary { background:var(--primary); color:white; }
+    .btn-secondary { background:var(--secondary); color:white; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:32px; }
+    .card { background:var(--bg-card); padding:36px; border-radius:24px; border:1px solid var(--border-soft); box-shadow:0 20px 45px rgba(15,23,42,0.06); }
+    form input, form select, form textarea { width:100%; padding:16px; border-radius:14px; border:1px solid var(--border-soft); margin-bottom:14px; font-size:1rem; }
+    form button { width:100%; padding:18px; border:none; border-radius:16px; background:var(--primary); color:white; font-weight:600; font-size:1.05rem; }
+    footer { background:#020617; color:#cbd5f5; padding:60px 0; }
+    footer a { color:#a5b4fc; text-decoration:none; }
+    footer p { font-size:0.9rem; color:#94a3b8; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Hire Trusted UK Tradespeople<br>Without Agency Fees</h1>
+    <p>Instant access to electricians, plumbers, carpenters and labourers across the UK. Hire direct, quickly and safely.</p>
+    <a href="#employers" class="btn btn-primary">I'm Hiring</a>
+    <a href="#candidates" class="btn btn-secondary">I'm Looking for Work</a>
+  </div>
+</header>
+
+<section id="employers">
+  <div class="container">
+    <h2>For Employers</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>What You Get</h3>
+        <ul>
+          <li>Verified UK tradespeople</li>
+          <li>Search by trade & location</li>
+          <li>Instant contact details</li>
+          <li>No commissions or contracts</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Pricing</h3>
+        <p><strong>£25</strong> per CV unlock</p>
+        <p><strong>£199/month</strong> unlimited access</p>
+        <p>Cancel anytime</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="candidates" style="background:var(--bg-soft);">
+  <div class="container">
+    <h2>For Tradespeople</h2>
+    <div class="grid">
+      <div class="card">
+        <form>
+          <h3>Join for Free</h3>
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email Address" required>
+          <input type="tel" placeholder="Phone Number" required>
+          <select required>
+            <option value="">Primary Trade</option>
+            <option>Electrician</option>
+            <option>Plumber</option>
+            <option>Carpenter</option>
+            <option>Labourer</option>
+            <option>Site Manager</option>
+          </select>
+          <input type="text" placeholder="Location (Postcode or City)" required>
+          <textarea placeholder="Certifications / Experience"></textarea>
+          <label style="font-size:0.85rem;">
+            <input type="checkbox" required> I consent to my details being shared with employers
+          </label>
+          <button type="submit">Create Free Profile</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Why Join?</h3>
+        <ul>
+          <li>100% free for workers</li>
+          <li>No recruiters chasing you</li>
+          <li>Real job opportunities</li>
+          <li>Work when you want</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>How It Works</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Tradespeople Join</h3><p>Submit your details once.</p></div>
+      <div class="card"><h3>2. Employers Search</h3><p>Filter by trade & location.</p></div>
+      <div class="card"><h3>3. Hire Direct</h3><p>Contact and start work.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container grid">
+    <div>
+      <h3 style="color:white;">UK Trade Hire</h3>
+      <p>Modern recruitment for the UK construction industry.</p>
+    </div>
+    <div>
+      <p><a href="privacy-policy.html">Privacy Policy</a></p>
+      <p><a href="terms-and-conditions.html">Terms & Conditions</a></p>
+      <p><a href="gdpr.html">GDPR</a></p>
+    </div>
+    <div>
+      <p>Contact: hello@uktradehires.com</p>
+      <p>© 2025 UK Trade Hire</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
